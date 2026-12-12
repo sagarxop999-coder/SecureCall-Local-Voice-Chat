@@ -1,0 +1,6 @@
+{
+  "name": "SecureCall",
+  "description": "Private offline local Wi-Fi, Hotspot, and Wi-Fi Direct encrypted voice calling and messaging app",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">SecureCall</string>
+    <string name="notification_channel_name">SecureCall Active Session</string>
+    <string name="notification_channel_desc">Keeps offline local Wi-Fi calls and host sessions active</string>
+    <string name="notification_hosting_title">SecureCall Host Active</string>
+    <string name="notification_hosting_body">Listening on local Wi-Fi/Hotspot for nearby peers</string>
+    <string name="notification_call_title">Encrypted Voice Call Active</string>
+    <string name="notification_call_body">Local offline call in progress</string>
+</resources>

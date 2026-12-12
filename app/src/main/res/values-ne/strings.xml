@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">SecureCall</string>
+    <string name="notification_channel_name">SecureCall सक्रिय सत्र</string>
+    <string name="notification_channel_desc">अफलाइन स्थानीय Wi-Fi कल र होस्ट सत्र सक्रिय राख्छ</string>
+    <string name="notification_hosting_title">SecureCall होस्ट सक्रिय छ</string>
+    <string name="notification_hosting_body">नजिकका डिभाइसहरूका लागि स्थानीय Wi-Fi/हटस्पटमा सुन्दैछ</string>
+    <string name="notification_call_title">इन्क्रिप्टेड भ्वाइस कल सक्रिय छ</string>
+    <string name="notification_call_body">स्थानीय अफलाइन कल चलिरहेको छ</string>
+</resources>
